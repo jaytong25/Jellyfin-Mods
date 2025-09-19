@@ -1,0 +1,9 @@
+{
+  "id": "jellyfin-mods",
+  "name": "Jellyfin Mods",
+  "url": "https://github.com/BobHasNoSoul/jellyfin-mods.git",
+  "description": "A collection of mods and customizations for Jellyfin.",
+  "version": "1.0.0",
+  "repository": "https://github.com/BobHasNoSoul/jellyfin-mods.git",
+  "manifest": "https://raw.githubusercontent.com/BobHasNoSoul/jellyfin-mods/main/manifest.json"
+}
